@@ -7,3 +7,4 @@ For this purpose, the application accesses the studio's YouTube channel to uploa
 [Privacy Policy](privacy.html)
 
 Contact: githubgdpr@pm.me
+
